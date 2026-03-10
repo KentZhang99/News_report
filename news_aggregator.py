@@ -454,7 +454,7 @@ def main():
             print(f"   摘要: {news['summary'][:50]}...")
         
         output_file = aggregator.generate_word(top_news,"news-report" + datetime.now().strftime("%Y-%m-%d-%H") + ".docx")
-        
+        aaasss   
         print("\n" + "=" * 50)
         print("🎉 任务完成！请打开 Word 文档查看")
         print("=" * 50)
